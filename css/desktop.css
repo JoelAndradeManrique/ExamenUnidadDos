@@ -1,0 +1,770 @@
+/* COMPLEMENTOS INICIALES ----------------- */
+@import url('https://fonts.googleapis.com/css?family=Abel|Oswald');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Zilla+Slab:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size:16px;
+    line-height:24px;
+    color: #333;
+}
+
+body{
+    font-family: 'Montserrat' sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: #333;;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.ancho {
+    /* border: 1px red solid; */
+    width: 1200px;
+    margin: auto;
+}
+
+.margen {
+    padding: 15px;
+}
+
+:root {
+    --morado1: #7564e5;
+    --morado2: #6a679c;
+    --amarillo: #fdb603;
+    --gris1: #efeded;
+    --gris2: #333;
+  }
+
+
+/* HEADER ------------------------------------ */
+
+.contenedor_cabecera {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.contenedor_cabecera_logo {
+    color: var(--morado1);
+    font-size: 30px;
+}
+
+.contenedor_menu ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    color: white;
+}
+
+.contenedor_menu ul li a{
+    padding: 0px 20px;
+    font-weight: bold;
+    color: black;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.contenedor_menu ul li a:hover {
+    color: var(--morado1);
+}
+
+.icono_menu{
+    color: var(--morado1);
+    padding: 10px;
+    font-size: 25px;
+    display: none;
+}
+
+/* HEADER STICKY */
+.header_sticky {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    z-index: 1000;
+    border-bottom: 1px solid var(--gris1);
+    padding: 10px 0;
+}
+
+/* SLIDER------------------------------------------- */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(27, 12, 121, 0.449); 
+  z-index: 0;
+}
+
+
+.hero_img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+.hero_texto {
+    max-width: 800px;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero_texto h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.hero_texto p {
+    font-size: 18px;
+    margin: 10px 0;
+    margin-bottom: 30px;
+}
+
+.hero_texto span {
+    color: var(--morado1);
+    font-weight: bold;
+}
+
+
+.hero_botones {
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    margin: 5px;
+}
+
+.btn_primary {
+    background: var(--morado1);
+    color: white;
+}
+
+.btn_secondary {
+    background: rgba(255, 255, 255, 0.318);
+    color: white;
+    border: 2px white solid
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* SECCIÓN WHO WE ARE -----------------------*/
+.bg_gris {
+    background-color: var(--gris1);
+}
+
+.who_we_are {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 60px 0;
+}
+
+
+.who_we_are_contenido {
+    width: 50%;
+    padding: 20px;
+}
+
+.who_titulo {
+    color: var(--morado1);
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.who_subtitulo {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.who_texto {
+    font-size: 16px;
+    color: var(--gris2);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+.btn_primary {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--morado1);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: background 0.3s ease;
+}
+
+.btn_primary:hover {
+    background: var(--morado2);
+}
+
+
+.who_we_are_imagen {
+    width: 40%;
+    text-align: right;
+    position: relative;
+}
+
+.who_we_are_imagen img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+/*---------------------------------------------------------- OUR SERVICE -------------------------*/
+.our_service {
+    text-align: center;
+    padding: 60px;
+}
+
+.service_titulo {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.service_titulo span {
+    color: var(--morado1);
+}
+
+.service_descripcion {
+    font-size: 16px;
+    color: var(--gris2);
+    margin: 10px 20px;
+}
+
+.service_contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    justify-content: center;
+}
+
+
+.service_card:nth-child(4) {
+    grid-column: 2;
+}
+
+.service_card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service_card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: rgba(117, 100, 229, 0.1);
+    color: var(--morado1);
+    border-radius: 50%;
+    margin-left: 110px;
+}
+
+.service_card:hover .service_icon {
+    background-color: var(--morado1);
+    color: white;
+}
+
+.service_card h4 {
+    font-size: 18px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.service_card p {
+    font-size: 14px;
+    color: var(--gris2);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.divider hr {
+    width: 60px;
+    border: none;
+    height: 3px;
+    background-color: var(--morado1);
+}
+
+.divider span {
+    font-size: 16px;
+    color: var(--morado1);
+    padding: 5px;
+}
+
+
+
+/*-----------------------------------OUR PORTFOLIO ------------------------- */
+.portfolio {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.portfolio_titulo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.portfolio_titulo span {
+    color: var(--morado1);
+}
+
+.portfolio_descripcion {
+    font-size: 16px;
+    color: var(--gris2);
+    margin: 10px 20px
+}
+
+
+.portfolio_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.portfolio_item {
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio_item img {
+    width: 100%;
+    display: block;
+    transition: transform 0.5s linear;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s linear;
+}
+
+
+.overlay h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.overlay .icons {
+    display: flex;
+    gap: 10px;
+}
+
+
+.overlay .icons i {
+    font-size: 18px;
+    background: white;
+    color: var(--morado1);
+    padding: 10px;
+    border-radius: 50%;
+    transition: background 0.3s linear, color 0.3s linear;
+}
+
+
+.portfolio_item:hover .overlay {
+    opacity: 1;
+}
+
+.portfolio_item:hover img {
+    transform: scale(1.1);
+}
+
+.overlay .icons i:hover {
+    background: var(--morado1);
+    color: white;
+}
+
+.divider_2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.divider_2 hr {
+    width: 60px;
+    border: none;
+    height: 3px;
+    background-color: var(--morado1);
+}
+
+.divider_2 span {
+    font-size: 16px;
+    color: var(--morado1);
+    padding: 5px;
+}
+
+/*---------------------------------------ZONA PARALLAX------------------------------------ */
+.parallax_stats {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: url(/img/parallaxs1.jpeg) no-repeat center top/cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+
+.parallax_overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(27, 12, 121, 0.449);
+    z-index: 1;
+}
+
+.stats_content {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    z-index: 2;
+}
+
+.stat_number {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--morado1);
+}
+
+.stat_label {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+/* SECCIÓN TEAM ------------------------------*/
+.team_section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.team_title {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.team_title span {
+    color: var(--morado1);
+}
+
+.team_description {
+    font-size: 16px;
+    color: var(--gris2);
+    max-width: 600px;
+    margin: 10px auto 40px;
+}
+
+
+.team_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.team_member {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+
+.team_img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.team_img img {
+    width: 100%;
+    display: block;
+    filter: blur(5px);
+    transition: all 0.4s linear;
+}
+
+
+.team_member:hover img {
+    filter: blur(0px);
+    transform: scale(1.05);
+}
+
+
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.team_member:hover .overlay {
+    opacity: 1;
+}
+
+
+.overlay h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--morado1);
+}
+
+.overlay p {
+    font-size: 14px;
+}
+
+
+.social_icons {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.social_icons i {
+    font-size: 16px;
+    color: white;
+    padding: 8px;
+    transition: 0.3s linear;
+}
+
+.social_icons i:hover {
+    background: var(--morado1);
+    color: white;
+}
+
+
+/*---------------------------------------------------OUR BLOG -------------------------------------------*/
+.blog_section {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.blog_title {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.blog_title span {
+    color: var(--morado1);
+}
+
+.blog_description {
+    font-size: 16px;
+    color: var(--gris2);
+    max-width: 600px;
+    margin: 10px auto 40px;
+}
+
+
+.blog_container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.blog_card {
+    width: 320px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.blog_img img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+.blog_content {
+    padding: 20px;
+    position: relative;
+    text-align: left;
+}
+
+.author {
+    position: absolute;
+    top: -30px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+}
+
+.author img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.blog_content h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+.blog_meta {
+    font-size: 12px;
+    color: var(--gris2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.blog_meta i {
+    color: var(--morado1);
+}
+
+
+.blog_text {
+    font-size: 14px;
+    color: var(--gris2);
+}
+
+.blog_readmore {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: var(--morado1);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.blog_readmore:hover {
+    color: var(--morado2);
+}
+
+/* FOOTER ------------------------------------------*/
+
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+}
+
+
+.footer_container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.back_to_top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: var(--morado1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
